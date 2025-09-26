@@ -1,0 +1,17 @@
+Converter Control Engineer-As a member of the Converter Control Development Team, you will contribute to the design of one of the most relevant parts of the Nordex wind turbines, being involved in the development of software functions for the Nordex in house converter
+
+Development of application software for wind turbine power converter in Matlab/Simulink
+PLC programming and library development in C/C++
+Specification of application software for wind turbine power converter in typical agile tools (Confluence, JIRA or equivalents)
+Specifying and development of validation tests for power converter application software.
+Test validation for application software development.
+Support power converter test bench validation
+Simulation model development for Hardware-in-the-loop (HiL) tests of wind turbine power converters
+Collaborate closely with power converter hardware development team, as well as internal departments.
+
+Your Profile
+
+BE/Btech or ME/Mtech in Electrical Engineering/Power Systems
+Minimum 3+ years of experience in the Wind Turbine and Power Converter Sectors.
+
+Nordex adheres to a policy of equal employment opportunity. All employment decisions are made without regard to religion, age, sex, color, national origin, handicap, or other protected class and are in full compliance with all federal and state laws.
